@@ -1,12 +1,19 @@
-# Donut Duel: The 1 kg High-Protein Recipe
+[![make.fun · u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/chenawa39-ctrl/makefun-donut-duel/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/chenawa39-ctrl/makefun-donut-duel/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 
-Entry for make.fun bounty
-`u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731`.
+# Donut Duel — 1 kg high-protein donut recipe
 
-`main.py` writes one complete donut recipe for 1 kg of high-protein
-flour to `/output/entry.txt`: exact amounts of flour, yeast, sugar,
-eggs, milk, butter and salt; kneading, proofing and frying steps with
-times and temperatures; two glaze variations; and three fail-proof
-tips for donuts that are not greasy, rise fully and stay soft.
+A complete 1 kg high-protein donut recipe: exact amounts, knead/proof/fry with times and temps, vanilla + chocolate glazes, and fail-proof tips. Written for the [Donut Duel bounty](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731) on make.fun.
 
-Run it with Python 3.13: `python3 main.py`.
+## Run
+
+```sh
+python3 main.py
+```
+
+Writes the recipe (1–1000 characters) to `/output/entry.txt`.
+
+## Referral
+
+make.fun referral code: `fmx6kng6`
