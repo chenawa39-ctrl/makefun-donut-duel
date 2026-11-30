@@ -9,7 +9,7 @@ LINE = (
     "Mix flour, yeast, sugar and salt. Add eggs and milk, knead 8 minutes, "
     "work in butter, knead 5 more minutes until smooth and elastic. Rest 15 minutes. "
     "Proof 60 minutes until doubled. Roll to 1.5 cm, cut rings, proof 30 minutes until puffy. "
-    "Fry in oil at 175 C, 60 to 90 seconds a side, until deep golden. Drain on a wire rack. "
+    "Fry in neutral oil at 175 C, 60 to 90 seconds a side, in batches of 4-5, until deep golden. Drain on a wire rack. "
     "Glaze 1, vanilla: 200 g icing sugar, 60 ml milk, 1 tsp vanilla. "
     "Glaze 2, chocolate: 150 g dark chocolate, 40 g butter, 2 tbsp cream, melted together. "
     "Tips: keep oil at 175 C - cooler oil soaks in and turns greasy, hotter oil browns the "
